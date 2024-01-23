@@ -12,3 +12,11 @@ Function names start with a small letter and are camel cased. The function name 
 
 ## Variables
 Function names start with a small letter and are camel cased. The variable name describes exactly what the variable is used for.
+
+## Issues
+Issues are used as an overview of what has to be done and what is already done.
+For every "to-do" an issue should be created. If a topic needs multiple different actions to be done/problems to be solved, an issue is to be be created for every single one of them.
+The person responsible for solving the issue is to be marked as the issue's assignee.
+Issues that are currently being worked on are to be marked with "doing".
+Issues that are done are to be marked with "review" and assigned to a different member to countercheck them. Issues marked with "review" should be reviewed and closed if they are implemented correctly or assigned back to the person responsible.
+Issues referring to a bug should be labeled as such.
