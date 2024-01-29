@@ -19,3 +19,6 @@ Grading criteria:
 - code readability
 - activity on git
 - presentation
+
+![image](https://github.com/leoboehm/2048/assets/152961746/3ced5970-5d11-46b8-9c04-ce208d8d48db)
+
