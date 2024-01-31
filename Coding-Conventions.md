@@ -22,7 +22,7 @@ A commit message should look something like this:
 - For every "to-do" an issue should be created. If a topic needs multiple different actions to be done/problems to be solved, an issue is to be be created for every single one of them.
 - The person responsible for solving the issue is to be marked as the issue's assignee.
 - Issues should also be labeled with their type.
-* "bug": something is wrong and needs fixing
-* "documentation": improvement or addition to documentation
-* "functionality": fundamental neccessary functionality (MUST)
-* "feature": optional feature (CAN)
+** "bug": something is wrong and needs fixing
+** "documentation": improvement or addition to documentation
+** "functionality": fundamental neccessary functionality (MUST)
+** "feature": optional feature (CAN)
