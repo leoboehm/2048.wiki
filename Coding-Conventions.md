@@ -5,7 +5,7 @@
 ## Commit Messages
 - Commit messages have give a short summery of what you did and have to be labeled with "ADD", "FIX", "REMOVE" or "WIP" (= work in progress)
 - If you worked on an issue, reference it in your commit message (#[issue number])
-> A commit message should look something like this:
+A commit message should look something like this:
 > ADD: #09 Added new class file
 
 ## Functions
