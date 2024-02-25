@@ -10,31 +10,33 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 - Sie können die Syntax und Semantik von Python (10)
 <!-- Eine Stelle aus ihrem Programmieren wählen auf die sie besonders stolz sind und begründen -->
 moveTiles Funktion in [Board.py](https://github.com/leoboehm/2048/blob/main/Board.py), Z. 107-226
-`def moveLeft(self):`
-        `# remember merged positions to prevent multiple merges in one move`
-        `mergedPositions = [[False for _ in range(4)] for _ in range(4)]`
+```
+def moveLeft(self):
+        # remember merged positions to prevent multiple merges in one move
+        mergedPositions = [[False for _ in range(4)] for _ in range(4)]
         
-        `for row in range(4):`
-            `for col in range(4):`
-                `moveRange = 0`
-                `# check how many rows the tile can move to the left`
-                `for colA in range(col):`
-                    `if self.grid[row][colA] == 0:`
-                        `moveRange += 1`
-                `# move tile to the left`
-                `if moveRange > 0:`
-                    `self.grid[row][col - moveRange] = self.grid[row][col]`
-                    `self.grid[row][col] = 0`
-                `# check whether the tile and it's neighbour have the same value and have not already merged`
-                `if self.grid[row][col - moveRange] == self.grid[row][col - moveRange - 1] \`
-                    `and not mergedPositions[row][col - moveRange - 1] \`
-                        `and not mergedPositions[row][col - moveRange]:`
-                    `# merge tiles`
-                    `self.grid[row][col - moveRange - 1] *= 2`
-                    `self.grid[row][col - moveRange] = 0`
-                    `mergedPositions[row][col - moveRange - 1] = True`
-                    `# update score`
-                    `self.score += self.grid[row][col - moveRange - 1]`
+        for row in range(4):
+            for col in range(4):
+                moveRange = 0
+                # check how many rows the tile can move to the left
+                for colA in range(col):
+                    if self.grid[row][colA] == 0:
+                        moveRange += 1
+                # move tile to the left
+                if moveRange > 0:
+                    self.grid[row][col - moveRange] = self.grid[row][col]
+                    self.grid[row][col] = 0
+                # check whether the tile and it's neighbour have the same value and have not already merged
+                if self.grid[row][col - moveRange] == self.grid[row][col - moveRange - 1] \
+                    and not mergedPositions[row][col - moveRange - 1] \
+                        and not mergedPositions[row][col - moveRange]:
+                    # merge tiles
+                    self.grid[row][col - moveRange - 1] *= 2
+                    self.grid[row][col - moveRange] = 0
+                    mergedPositions[row][col - moveRange - 1] = True
+                    # update score
+                    self.score += self.grid[row][col - moveRange - 1]
+```
 Auf diese Funktion sind wir besonders stolz, da es viel Verständnis sowohl für die Syntax und Semantik von Python als auch für die logischen Abläufe hinter dem Code gebraucht hat. Wir mussten also nicht nur die Struktur von if-clauses und nested loops verstehen und anwenden, sondern auch verstehen, wie wir es schaffen können, die Zahlenfelder auf dem Spielfeld zu "bewegen", Zusammenstöße zu erkennen und die Werte dementsprechend anzupassen.
 
 - Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
