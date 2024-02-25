@@ -47,7 +47,9 @@ Wir haben anhand von GitHub-Issues Aufgabenpakete erstellt und aufgeteilt, in ge
 - Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
 <!-- Eine Stelle aus dem Projekt wählen auf die sie besonders stolz sind und begründen -->
 Besonders stolz sind wir auf das Grid-System, in dem die Zahlenwerte der einzelnen Felder gespeichert werden. Dieses haben wir als nested Array implementiert, um so die Zeilen und Spalten des Spielfeldes zu mimiken und konnten dann über (nested) loops die einzelnen Werte an der entsprechenden Stelle im Grid ansprechen.
-```self.grid = [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]]```
+```
+self.grid = [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]]
+```
 
 ## METHODENKOMPETENZ (10 Punkte)
 - Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)
