@@ -6,6 +6,12 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 ## FACHKOMPETENZ (40 Punkte)
 - Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 <!-- Siehe Kenntnisse in prozeduraler Programmierung: zutreffendes wählen und beweisen-->
+Datentypen -> Wir haben unterschiedliche Datentypen verwendet und umgewandelt (z.B. Zahl zu String, Float zu Int)
+E/A-Operationen: Wir haben über keydown-Erkennung den User-Input angebunden und verarbeiten diesen, um das Spiel zu steuern.
+Kontrollstrukturen -> Wir haben sowohl mit if-clauses als auch loops gearbeitet, um den Spiellauf zu steuern, Werte zu verarbeiten und bspw. zu checken, ob ein Zug möglich ist.
+Funktionen -> Wir haben sowohl mit Funktionen, als auch mit Klassen (Board.py & App.py) gearbeitet.
+Stringverarbeitung -> Wir haben Strings genutzt, um bspw. Texte auf dem Bildschirm darzustellen aber auch code-intern, z.B. um die Richtung, in die sich die Felder bewegen sollen von Funktion zu Funktion durchzugeben.
+Strukturierte Datentypen -> Wir haben das Grid-System als nested array implementiert.
 
 - Sie können die Syntax und Semantik von Python (10)
 <!-- Eine Stelle aus ihrem Programmieren wählen auf die sie besonders stolz sind und begründen -->
