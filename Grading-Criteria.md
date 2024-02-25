@@ -10,7 +10,8 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 - Sie können die Syntax und Semantik von Python (10)
 <!-- Eine Stelle aus ihrem Programmieren wählen auf die sie besonders stolz sind und begründen -->
 moveTiles Funktion in [Board.py](https://github.com/leoboehm/2048/blob/main/Board.py), Z. 107-226
-` def moveLeft(self):
+`
+def moveLeft(self):
         # remember merged positions to prevent multiple merges in one move
         mergedPositions = [[False for _ in range(4)] for _ in range(4)]
         
